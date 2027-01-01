@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 196" width="1000" height="196">
+<defs><linearGradient id="g"><stop stop-color="#0c2334"/><stop offset="1" stop-color="#09534f"/></linearGradient><pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#86e6cb" opacity=".32"/></pattern></defs>
+<rect width="1000" height="196" rx="18" fill="url(#g)"/><path fill="url(#p)" d="M550 0h430v196H550z"/>
+<g font-family="Arial,sans-serif"><text x="46" y="45" fill="#82efd3" font-size="15" letter-spacing="4">IT PORTFOLIO</text><text x="42" y="116" fill="white" font-size="64" font-weight="700" letter-spacing="-2">Hyuna Song</text><text x="46" y="159" fill="#def6f4" font-size="21">Applications　/　Systems　/　Security</text></g>
+<g stroke="#69d9bc" stroke-width="2" fill="#10464c"><path d="M674 116l121-59 121 59-121 60Z"/><path d="M674 91l121-59 121 59-121 60Z"/><path fill="#167569" d="M674 66L795 7l121 59-121 60Z"/><path stroke="#d6ffec" stroke-width="4" fill="none" d="M776 52l-29 14 29 14m38-28 29 14-29 14m-7-37-24 46"/></g></svg>
