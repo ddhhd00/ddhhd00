@@ -1,4 +1,4 @@
-<img width="100%" src="https://raw.githubusercontent.com/ddhhd00/ddhhd00/main/portfolio.svg" alt="Hyuna Song · Applications / Systems / Security">
+
 
 <p align="center"><b>대학 정보시스템 개발 · 운영 · 정보보호</b><br>
 학사 평가자료 처리를 자동화하고, 대학의 LMS 백업 장애 조치 결과를 확인하고 공기업의 보안 점검 이력을 관리했습니다.</p>
